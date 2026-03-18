@@ -1,0 +1,17 @@
+name: customeranalysis-bundle-sagar
+version: v1beta
+type: bundle
+tags:
+  - dataproduct
+description: This bundle resource is for the customer360 data product.
+layer: user
+
+bundle:
+  resources:
+    - id: lens
+      file: /Users/sagaravhad/dataos/onboarding_code/BTS-onboarding/training/build/semantic-model/deployment.yaml
+      workspace: public
+
+    - id: quality-check
+      file: /Users/sagaravhad/dataos/onboarding_code/BTS-onboarding/training/build/slo/output/customer360.yml
+      workspace: public
