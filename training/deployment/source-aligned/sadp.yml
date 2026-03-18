@@ -1,4 +1,4 @@
-name: sagarcustomerdata360
+name: reshmacustomerdata360
 version: v1beta
 type: data
 description: Source-aligned Data Product
@@ -11,7 +11,7 @@ v1beta:
     meta:
       title: Customer Data - BTS onboarding Sagar
     collaborators:
-      - name: sagaravhad      #Provide dataos id 
+      - name: reshmabangar      #Provide dataos id 
         description: owner
       - name: sanduvenkatasujatha
         description: developer
@@ -23,17 +23,17 @@ v1beta:
       ref: bundle:v1beta:customer360-bundle
     inputs:
       - refType: dataos
-        ref: dataos://sujathadepot:public/customers
+        ref: dataos://reshmadepot:public/customers
 
       - refType: dataos
-        ref: dataos://sujathadepot:public/orders
+        ref: dataos://reshmadepot:public/orders
 
       - refType: dataos
-        ref: dataos://sujathadepot:public/customer_events
+        ref: dataos://reshmadepot:public/customer_events
 
     outputs:
 
       - refType: dataos
-        ref: dataset:icebase:sujathaschema:customer_360_dataset
+        ref: dataset:icebase:reshmaschema:customer_360_dataset
 
 

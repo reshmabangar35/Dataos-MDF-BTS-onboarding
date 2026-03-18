@@ -31,7 +31,7 @@ cluster:
       - address: dataos://gateway:default
       - address: dataos://metisdb:default
       - address: dataos://depotservice:default
-      - address: dataos://sujathadepot:default
+      - address: dataos://reshmadepot:default
     
     coordinatorEnvs:
       JVM__opts: >

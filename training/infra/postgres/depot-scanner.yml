@@ -1,4 +1,4 @@
-name: sujathadepotscanner
+name: reshmadepotscanner
 version: v1
 type: workflow
 tags:
@@ -12,4 +12,4 @@ workflow:
         compute: runnable-default
         runAsUser: metis
         stackSpec:
-          depot: dataos://sujathadepot
+          depot: dataos://reshmadepot
